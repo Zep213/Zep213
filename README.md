@@ -23,6 +23,6 @@ Docker · Kubernetes · Git · Python
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/josephdev213)
+[LinkedIn](https://www.linkedin.com/in/josephdev213) · [E-mail](mailto:josephalexandre213@gmail.com)
 
 📌 Open to back-end internship and junior opportunities.
