@@ -26,9 +26,10 @@
 
 ## 🛠️ Ferramentas & Ambiente
 
-**IDE**
+**IDEs & Editores**
 
 ![IntelliJ IDEA](https://img.shields.io/badge/IDE-IntelliJ_IDEA-informational?style=flat&logo=intellijidea&logoColor=white&color=000000)
+![VS Code](https://img.shields.io/badge/Editor-VS_Code-informational?style=flat&logo=visual-studio-code&logoColor=white&color=0078D7)
 
 **Back-end**
 
