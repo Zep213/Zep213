@@ -1,28 +1,56 @@
-# Hi, I'm Joseph 👋
+<img width="100%" src="assets/banner.svg" alt="Joseph Alexandre, desenvolvedor back-end Java">
 
-Back-end developer focused on **Java and Spring Boot**.
-Computer Science student at Faculdade Católica da Paraíba, based in Ceará, Brazil.
+### Olá 👋
 
-I enjoy building clean, well-documented and maintainable APIs. I also work with
-public procurement at my city hall, where I learned that technology in the public
-sector has to be reliable, traceable and transparent.
+## 🙋‍♂️ Sobre
+- Graduando em Ciência da Computação na Faculdade Católica da Paraíba
+- Desenvolvedor back-end com foco em Java e Spring Boot
+- Trabalho com licitações na prefeitura da minha cidade, onde aprendi que tecnologia no setor público precisa ser confiável, rastreável e transparente
+- 📍 Ceará, Brasil
+- 📌 Aberto a vagas de estágio e júnior em back-end
 
-## Featured projects
+## 🚀 Projetos em destaque
+- **[queueManager](https://github.com/Zep213/queueManager)**: gerenciamento de filas em tempo real. Java 21, Spring Boot, Spring Security, WebSocket, MongoDB e Docker.
+- **Servio** *(privado)*: escalas multi-tenant para equipes paroquiais, com convites e confirmações por e-mail. Java 25, Spring Boot e React.
+- **[Transcrição de documentos](https://github.com/Zep213/desafio-programador)**: desafio que extrai dados de PDFs para planilhas. Python, FastAPI e OCR.
 
-- **[queueManager](https://github.com/Zep213/queueManager)**: real-time queue management
-  system. Java 21, Spring Boot, Spring Security, WebSocket, MongoDB, Docker.
-- **Servio** *(private)*: multi-tenant scheduling app for parish volunteer teams,
-  with e-mail invitations and confirmations. Java 25, Spring Boot, React.
-- **[Document transcription](https://github.com/Zep213/desafio-programador)**: coding
-  challenge that extracts data from PDFs into spreadsheets. Python, FastAPI, OCR.
+## 💼 Skills
 
-## Tech
+| | | | | | | |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| <img alt="Java" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"> | <img alt="Spring Boot" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg"> | <img alt="Python" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"> | <img alt="FastAPI" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"> | <img alt="React" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"> | <img alt="PostgreSQL" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"> | <img alt="MongoDB" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"> |
+| Java | Spring Boot | Python | FastAPI | React | PostgreSQL | MongoDB |
+| <img alt="Redis" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg"> | <img alt="Kafka" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg"> | <img alt="Docker" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg"> | <img alt="Kubernetes" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg"> | <img alt="Git" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"> | <img alt="GitHub" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"> | <img alt="IntelliJ" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg"> |
+| Redis | Kafka | Docker | Kubernetes | Git | GitHub | IntelliJ |
 
-Java · Spring Boot · Spring Data JPA · REST · Kafka · Redis · PostgreSQL · MongoDB ·
-Docker · Kubernetes · Git · Python
+## 🛠️ Ferramentas & Ambiente
 
-## Contact
+**IDE**
 
-[LinkedIn](https://www.linkedin.com/in/josephdev213) · [E-mail](mailto:josephalexandre213@gmail.com)
+![IntelliJ IDEA](https://img.shields.io/badge/IDE-IntelliJ_IDEA-informational?style=flat&logo=intellijidea&logoColor=white&color=000000)
 
-📌 Open to back-end internship and junior opportunities.
+**Back-end**
+
+![Spring Boot](https://img.shields.io/badge/Framework-Spring_Boot-informational?style=flat&logo=springboot&logoColor=white&color=6DB33F)
+![FastAPI](https://img.shields.io/badge/Framework-FastAPI-informational?style=flat&logo=fastapi&logoColor=white&color=009688)
+
+**Banco de Dados**
+
+![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-informational?style=flat&logo=postgresql&logoColor=white&color=336791)
+![MongoDB](https://img.shields.io/badge/Database-MongoDB-informational?style=flat&logo=mongodb&logoColor=white&color=47A248)
+
+**Infra & Versionamento**
+
+![Docker](https://img.shields.io/badge/Container-Docker-informational?style=flat&logo=docker&logoColor=white&color=2496ED)
+![Git](https://img.shields.io/badge/Version_Control-Git-informational?style=flat&logo=git&logoColor=white&color=F05032)
+
+## 📈 Estatísticas
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Zep213&theme=tokyonight&locale=pt_BR&hide_border=true" width="80%" alt="Sequência de contribuições">
+</div>
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-josephdev213-0A66C2?style=flat)](https://www.linkedin.com/in/josephdev213)
+[![E-mail](https://img.shields.io/badge/E--mail-contato-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:josephalexandre213@gmail.com)
