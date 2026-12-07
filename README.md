@@ -1,6 +1,6 @@
-<img width="100%" src="assets/banner.svg" alt="Joseph Alexandre, desenvolvedor back-end Java">
-
 ### Olá 👋
+
+<img width="100%" src="assets/banner.svg" alt="Joseph Alexandre, desenvolvedor back-end Java">
 
 ## 🙋‍♂️ Sobre
 - Graduando em Ciência da Computação na Faculdade Católica da Paraíba
